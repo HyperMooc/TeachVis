@@ -1,0 +1,258 @@
+[
+    {
+      "startTime": 11.73,
+      "endTime": 26.76,
+      "content": "课程引言与回顾",
+      "children": [
+        {
+          "startTime": 11.73,
+          "endTime": 19.23,
+          "content": "回顾上节内容（大模型基础）",
+          "type": "theory",
+          "slide": "18",
+          "content_relation":["18text1","18text2","18text3","18text4","18text5"] 
+        },
+        {
+          "startTime": 19.47,
+          "endTime": 23.52,
+          "content": "本节学习目标",
+          "type": "theory"
+        }
+      ],
+      "slides": [
+        "18"
+      ],
+      "slide18": ["text1", "text2", "text3","text4","text5"]
+    },
+    {
+      "startTime": 26.76,
+      "endTime": 77.58,
+      "content": "大模型智能体基础概念",
+      "children": [
+        {
+          "startTime": 28.65,
+          "endTime": 36.39,
+          "content": "简单智能体的定义与组成",
+          "type": "theory",
+          "slide": "30",
+          "content_relation":["30text1","30text2","30teacher1","30pic2","30pic3"] 
+        },
+        {
+          "startTime": 37.23,
+          "endTime": 47.73,
+          "content": "智能体设计原理（逻辑与知识调用）",
+          "type": "theory",
+          "content_relation":["60text1","60text2"] 
+          
+        },
+        {
+          "startTime": 48.36,
+          "endTime": 54.87,
+          "content": "实际案例：制作PPT助手",
+          "type": "practice",
+          "slide": "60",
+          "content_relation":["60pic1","60pic2"] 
+        }
+      ],
+      "slides": [
+        "30",
+        "60"
+      ],
+      "slide30": ["teacher1", "text1", "text2", "pic2","pic3"],
+      "slide60": ["text1", "text2", "pic1","pic2"]
+    },
+    {
+      "startTime": 77.79,
+      "endTime": 170.43,
+      "content": "钉钉平台智能体开发",
+      "children": [
+        {
+          "startTime": 77.79,
+          "endTime": 95.31,
+          "content": "钉钉内置智能体功能演示",
+          "type": "practice",
+          "slide": ["88","90"],
+          "content_relation":["88text1","88text2","88text3","88pic1","88pic2","90text1","90teacher1","90pic2"] 
+         
+        },
+        {
+          "startTime": 95.34,
+          "endTime": 112.5,
+          "content": "创建自定义智能体步骤",
+          "type": "practice",
+          "slide": "115",
+          "content_relation":["115text1","115pic1","115teacher1"] 
+        },
+        {
+          "startTime": 116.13,
+          "endTime": 132.15,
+          "content": "模板应用与功能拓展",
+          "type": "practice",
+          "slide":["126","145"], 
+          "content_relation":["126text1","126pic1","126teacher1","145text1","145text2","145text3","145text4","145pic1"] 
+          
+        }
+      ],
+      "slides": [
+        "88",
+        "90",
+        "115",
+        "126",
+        "145"
+      ],
+      "slide88": ["text1", "text2", "text3","pic1"],
+      "slide90": ["teacher1","text1", "pic2"],
+      "slide115": ["teacher1","text1", "pic1"],
+      "slide126": ["teacher1","text1", "pic1"],
+      "slide145": ["text1", "text2", "text3","text4","pic1"]
+    },
+    {
+      "startTime": 168.78,
+      "endTime": 355.59,
+      "content": "扣子平台开发实战",
+      "children": [
+        {
+          "startTime": 172.32,
+          "endTime": 183.57,
+          "content": "平台选择与项目创建",
+          "type": "practice"
+        },
+        {
+          "startTime": 187.11,
+          "endTime": 207.3,
+          "content": "手动创建 vs AI创建模式对比",
+          "type": "theory",
+          "slide": "206",
+          "content_relation":["206text1","206pic2"]
+        },
+        {
+          "startTime": 209.07,
+          "endTime": 221.97,
+          "content": "旅游助手案例开发",
+          "type": "practice",
+          "slide": "206",
+          "content_relation":["206teacher1","206text2"] 
+        },
+        {
+          "startTime": 238.8,
+          "endTime": 243.9,
+          "content": "功能测试：旅行规划问答",
+          "type": "practice",
+          "slide": "270",
+          "content_relation":["270text1","270teacher1","270pic2"] 
+        },
+        {
+          "startTime": 248.49,
+          "endTime": 272.07,
+          "content": "提示词工程三要素（角色/工具/规则）",
+          "type": "theory",
+          "slide": "270",
+          "content_relation":["270text2"] 
+        },
+        {
+          "startTime": 279.48,
+          "endTime": 293.58,
+          "content": "工具集成：墨迹天气API接入",
+          "type": "practice",
+          "slide": "288",
+          "content_relation":["288text1","288text2","288text3","288pic1"] 
+        },
+        {
+          "startTime": 303.33,
+          "endTime": 355.59,
+          "content": "完整开发流程演示",
+          "type": "practice"
+        }
+      ],
+      "slides": [
+        "206",
+        "270",
+        "288"
+      ],
+      "slide206": ["teacher1","text1", "text2","pic2"],
+      "slide270": ["teacher1","text1","text2","pic2"],
+      "slide288": ["text1", "text2", "text3","pic1"]
+    },
+    {
+      "startTime": 438.27,
+      "endTime": 495.93,
+      "content": "智能体能力扩展",
+      "children": [
+        {
+          "startTime": 438.27,
+          "endTime": 446.32,
+          "content": "插件扩展原理",
+          "type": "theory"
+        },
+        {
+          "startTime": 446.58,
+          "endTime": 469.86,
+          "content": "酒店查询功能开发实战",
+          "type": "practice"
+        },
+        {
+          "startTime": 470.19,
+          "endTime": 482.82,
+          "content": "综合应用：高性价比酒店推荐",
+          "type": "practice"
+        }
+      ]
+    },
+    {
+      "startTime": 502.44,
+      "endTime": 617.71,
+      "content": "高级开发模式",
+      "children": [
+        {
+          "startTime": 502.44,
+          "endTime": 518.4,
+          "content": "简单提示词 vs 工作流模式对比",
+          "type": "theory",
+          "slide": "510",
+          "content_relation":["510pic2","510pic1","510text1"] 
+        },
+        {
+          "startTime": 519.06,
+          "endTime": 533.97,
+          "content": "工作流模式概念解析",
+          "type": "theory",
+          "content_relation":["510text2"]
+        },
+        {
+          "startTime": 534.18,
+          "endTime": 549.78,
+          "content": "多智能体工作流设计",
+          "type": "theory"
+        },
+        {
+          "startTime": 553.95,
+          "endTime": 577.92,
+          "content": "节点式开发架构",
+          "type": "theory",
+          "content_relation":["510text3"]
+
+        },
+        {
+          "startTime": 579.09,
+          "endTime": 584.4,
+          "content": "开发实践建议",
+          "type": "practice",
+          "content_relation":["608text1"]
+        },
+        {
+          "startTime": 586.53,
+          "endTime": 601.38,
+          "content": "模式选择策略",
+          "type": "theory",
+          "slide": "608",
+          "content_relation":["608text2","608text3","608pic1","608pic2"] 
+        }
+      ],
+      "slides": [
+        "510",
+        "608"
+      ],
+      "slide510": ["text1", "text2", "text3","pic1","pic2"],
+      "slide608": ["text1", "text2", "text3","pic1","pic2"]
+    }
+  ]

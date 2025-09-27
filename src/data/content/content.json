@@ -1,0 +1,200 @@
+[
+  {
+    "startTime": 0.0,
+    "endTime": 43.17,
+    "content": "课程导入与核心概念引入",
+    "children": [
+      {
+        "startTime": 15.21,
+        "endTime": 22.86,
+        "content": "讲师介绍与课程欢迎"
+      },
+      {
+        "startTime": 24.0,
+        "endTime": 29.19,
+        "content": "课程主题概述：程序结构与模块化设计"
+      },
+      {
+        "startTime": 33.87,
+        "endTime": 43.17,
+        "content": "自顶向下设计思想引入（切西瓜案例）"
+      }
+    ],
+    "slides": [
+      "30"
+    ],
+    "slide30": ["text", "text", "text","text","text"]
+  },
+  {
+    "startTime": 44.76,
+    "endTime": 132.15,
+    "content": "自顶向下设计原理详解",
+    "children": [
+      {
+        "startTime": 44.76,
+        "endTime": 77.58,
+        "content": "问题分解方法论（计算表面积案例）"
+      },
+      {
+        "startTime": 96.42,
+        "endTime": 107.31,
+        "content": "任务分解三步骤：分解→细化→封装"
+      },
+      {
+        "startTime": 108.3,
+        "endTime": 132.15,
+        "content": "编程实现映射：函数→文件→工程"
+      }
+    ],
+    "slides": [
+      "116",
+      "120",
+      "131",
+      "90"
+    ],
+    "slide116": ["text", "text", "pic"],
+    "slide120": ["text", "text", "pic"],
+    "slide131": ["text", "text", "pic"],
+    "slide90": ["text", "text", "text","pic","pic"]
+  },
+  {
+    "startTime": 135.66,
+    "endTime": 236.19,
+    "content": "实例分析 - 系统分解实战",
+    "children": [
+      {
+        "startTime": 172.8,
+        "endTime": 207.93,
+        "content": "空调控制系统",
+        "children": [
+          {
+            "startTime": 172.8,
+            "endTime": 182.67,
+            "content": "四大基础模块：除湿/送风/制热/制冷"
+          },
+          {
+            "startTime": 187.68,
+            "endTime": 198.45,
+            "content": "子模块复用：风速调节/温度控制"
+          },
+          {
+            "startTime": 204.18,
+            "endTime": 207.93,
+            "content": "模块封装优化"
+          }
+        ]
+      },
+      {
+        "startTime": 238.56,
+        "endTime": 283.56,
+        "content": "师生信息管理系统",
+        "children": [
+          {
+            "startTime": 238.56,
+            "endTime": 246.39,
+            "content": "顶层划分：教师系统+学生系统"
+          },
+          {
+            "startTime": 249.09,
+            "endTime": 253.44,
+            "content": "功能细化：登录/展示/统计"
+          },
+          {
+            "startTime": 272.52,
+            "endTime": 283.56,
+            "content": "基础函数实现"
+          }
+        ]
+      }
+    ],
+    "slides": [
+      "210",
+      "235"
+    ],
+    "slide210": ["text", "text", "pic"],
+    "slide235": ["text", "text", "pic"]
+  },
+  {
+    "startTime": 294.51,
+    "endTime": 354.81,
+    "content": "实例分析延续 - 外卖系统分解",
+    "children": [
+      {
+        "startTime": 295.65,
+        "endTime": 304.44,
+        "content": "顶层模块：店铺管理+骑手管理"
+      },
+      {
+        "startTime": 307.47,
+        "endTime": 313.68,
+        "content": "核心子功能：店铺信息/点餐/配送"
+      },
+      {
+        "startTime": 318.75,
+        "endTime": 324.18,
+        "content": "原子任务分解：评分/展示等"
+      },
+      {
+        "startTime": 339.93,
+        "endTime": 354.81,
+        "content": "模块化工程构建"
+      }
+    ],
+    "slides": [
+      "324",
+      "354"
+    ],
+    "slide324": ["text", "text", "pic"],
+    "slide354": ["text", "text", "pic"]
+  },
+  {
+    "startTime": 356.49,
+    "endTime": 420.0,
+    "content": "模块化设计的工程价值",
+    "children": [
+      {
+        "startTime": 356.49,
+        "endTime": 366.21,
+        "content": "C语言模块化特性：函数→文件→工程"
+      },
+      {
+        "startTime": 381.27,
+        "endTime": 395.61,
+        "content": "核心优势：降低复杂度/提高可靠性"
+      },
+      {
+        "startTime": 398.01,
+        "endTime": 404.64,
+        "content": "可维护性增强"
+      },
+      {
+        "startTime": 406.59,
+        "endTime": 420.0,
+        "content": "C语言在结构化开发中的核心地位"
+      }
+    ],
+    "slides": [
+      "374",
+      "420"
+    ],
+    "slide374": ["text", "pic","pic","pic"],
+    "slide420": ["text", "text"]
+  },
+  {
+    "startTime": 421.71,
+    "endTime": 431.82,
+    "content": "课程总结",
+    "children": [
+      {
+        "startTime": 421.71,
+        "endTime": 427.02,
+        "content": "核心内容回顾"
+      },
+      {
+        "startTime": 430.11,
+        "endTime": 431.82,
+        "content": "课程结束致谢"
+      }
+    ]
+  }
+]

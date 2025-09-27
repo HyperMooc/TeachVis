@@ -1,0 +1,79 @@
+
+{
+    "courseTitle": "C语言高级实战",
+    "teacher": "周老师",
+    "time": "00:07:22",
+    "timeline": [
+      {
+        "start": "00:00:00",
+        "end": "00:00:15",
+        "style": "slide"
+      },
+      {
+        "start": "00:00:15",
+        "end": "00:00:23",
+        "style":["slide","say"]
+      },
+      {
+        "start": "00:00:23",
+        "end": "00:00:32",
+        "style": "slide"
+      }, 
+      {
+        "start": "00:00:32",
+        "end": "00:00:42",
+        "style": ["slide","say"]
+      },
+      {
+        "start": "00:00:42",
+        "end": "00:01:35",
+        "style": "slide"
+      },
+      {
+        "start": "00:01:35",
+        "end": "00:01:50",
+        "style": ["slide","say"]
+      },
+      {
+        "start": "00:01:50",
+        "end": "00:02:15",
+        "style": "slide"
+      },
+      {
+        "start": "00:02:15",
+        "end": "00:02:49",
+        "style": ["slide","say"]
+      },
+      {
+        "start": "00:02:49",
+        "end": "00:03:31",
+        "style": "slide"
+      },
+      {
+        "start": "00:03:31",
+        "end": "00:03:43",
+        "style": ["slide","say"]
+      },
+      {
+        "start": "00:03:43",
+        "end": "00:03:57",
+        "style": "slide"
+      },
+      {
+        "start": "00:03:57",
+        "end": "00:04:07",
+        "style": ["slide","say"]
+      },
+      {
+        "start": "00:04:07",
+        "end": "00:06:59",
+        "style": "slide"
+      },
+      {
+        "start": "00:06:59",
+        "end": "00:07:22",
+        "style": ["slide","say"]
+      }
+      
+    ]
+  }

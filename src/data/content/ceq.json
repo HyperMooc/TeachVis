@@ -1,0 +1,244 @@
+{
+    "students": [
+    {
+    "id": 1,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 1,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 2,
+    "good_teaching": 5,
+    "clear_goals": 5,
+    "appropriate_workload": 2,
+    "appropriate_assessment": 4,
+    "generic_skills": 5
+    },
+    {
+    "id": 3,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 1,
+    "appropriate_assessment": 4,
+    "generic_skills": 4
+    },
+    {
+    "id": 4,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 3,
+    "appropriate_assessment": 5,
+    "generic_skills": 2
+    },
+    {
+    "id": 5,
+    "good_teaching": 4,
+    "clear_goals": 3,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 4,
+    "generic_skills": 5
+    },
+    {
+    "id": 6,
+    "good_teaching": 5,
+    "clear_goals": 5,
+    "appropriate_workload": 2,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 7,
+    "good_teaching": 3,
+    "clear_goals": 4,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 1,
+    "generic_skills": 4
+    },
+    {
+    "id": 8,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 1,
+    "appropriate_assessment": 5,
+    "generic_skills": 5
+    },
+    {
+    "id": 9,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 4,
+    "generic_skills": 3
+    },
+    {
+    "id": 10,
+    "good_teaching": 5,
+    "clear_goals": 3,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 11,
+    "good_teaching": 4,
+    "clear_goals": 4,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 2,
+    "generic_skills": 5
+    },
+    {
+    "id": 12,
+    "good_teaching": 5,
+    "clear_goals": 5,
+    "appropriate_workload": 3,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 13,
+    "good_teaching": 2,
+    "clear_goals": 3,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 1,
+    "generic_skills": 2
+    },
+    {
+    "id": 14,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 5,
+    "generic_skills": 5
+    },
+    {
+    "id": 15,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 4,
+    "generic_skills": 4
+    },
+    {
+    "id": 16,
+    "good_teaching": 3,
+    "clear_goals": 4,
+    "appropriate_workload": 2,
+    "appropriate_assessment": 4,
+    "generic_skills": 3
+    },
+    {
+    "id": 17,
+    "good_teaching": 5,
+    "clear_goals": 5,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 5,
+    "generic_skills": 5
+    },
+    {
+    "id": 18,
+    "good_teaching": 4,
+    "clear_goals": 3,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 2,
+    "generic_skills": 4
+    },
+    {
+    "id": 19,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 1,
+    "appropriate_assessment": 5,
+    "generic_skills": 3
+    },
+    {
+    "id": 20,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 4,
+    "generic_skills": 5
+    },
+    {
+    "id": 21,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 3,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 22,
+    "good_teaching": 3,
+    "clear_goals": 4,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 1,
+    "generic_skills": 4
+    },
+    {
+    "id": 23,
+    "good_teaching": 5,
+    "clear_goals": 5,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 5,
+    "generic_skills": 5
+    },
+    {
+    "id": 24,
+    "good_teaching": 4,
+    "clear_goals": 3,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 3,
+    "generic_skills": 2
+    },
+    {
+    "id": 25,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    },
+    {
+    "id": 26,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 2,
+    "appropriate_assessment": 4,
+    "generic_skills": 5
+    },
+    {
+    "id": 27,
+    "good_teaching": 3,
+    "clear_goals": 2,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 1,
+    "generic_skills": 2
+    },
+    {
+    "id": 28,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 4,
+    "appropriate_assessment": 5,
+    "generic_skills": 5
+    },
+    {
+    "id": 29,
+    "good_teaching": 4,
+    "clear_goals": 5,
+    "appropriate_workload": 5,
+    "appropriate_assessment": 4,
+    "generic_skills": 4
+    },
+    {
+    "id": 30,
+    "good_teaching": 5,
+    "clear_goals": 4,
+    "appropriate_workload": 3,
+    "appropriate_assessment": 5,
+    "generic_skills": 4
+    }
+    ]
+    }

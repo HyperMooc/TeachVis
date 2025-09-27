@@ -1,0 +1,154 @@
+{
+    "students": [
+      {
+        "id": 1,
+        "quiz_score": 80,
+        "major": "Computer Science"
+      },
+      {
+        "id": 2,
+        "quiz_score": 70,
+        "major": "Mathematics"
+      },
+      {
+        "id": 3,
+        "quiz_score": 90,
+        "major": "Physics"
+      },
+      {
+        "id": 4,
+        "quiz_score": 60,
+        "major": "Biology"
+      },
+      {
+        "id": 5,
+        "quiz_score": 80,
+        "major": "Engineering"
+      },
+      {
+        "id": 6,
+        "quiz_score": 80,
+        "major": "Engineering"
+      },
+      {
+        "id": 7,
+        "quiz_score": 90,
+        "major": "Computer Science"
+      },
+      {
+        "id": 8,
+        "quiz_score": 60,
+        "major": "Biology"
+      },
+      {
+        "id": 9,
+        "quiz_score": 80,
+        "major": "Mathematics"
+      },
+      {
+        "id": 10,
+        "quiz_score": 80,
+        "major": "Computer Science"
+      },
+      {
+        "id": 11,
+        "quiz_score": 70,
+        "major": "Physics"
+      },
+      {
+        "id": 12,
+        "quiz_score": 80,
+        "major": "Engineering"
+      },
+      {
+        "id": 13,
+        "quiz_score": 70,
+        "major": "Mathematics"
+      },
+      {
+        "id": 14,
+        "quiz_score": 90,
+        "major": "Computer Science"
+      },
+      {
+        "id": 15,
+        "quiz_score": 70,
+        "major": "Mathematics"
+      },
+      {
+        "id": 16,
+        "quiz_score": 80,
+        "major": "Engineering"
+      },
+      {
+        "id": 17,
+        "quiz_score": 70,
+        "major": "Physics"
+      },
+      {
+        "id": 18,
+        "quiz_score": 90,
+        "major": "Computer Science"
+      },
+      {
+        "id": 19,
+        "quiz_score": 80,
+        "major": "Biology"
+      },
+      {
+        "id": 20,
+        "quiz_score": 60,
+        "major": "Mathematics"
+      },
+      {
+        "id": 21,
+        "quiz_score": 90,
+        "major": "Computer Science"
+      },
+      {
+        "id": 22,
+        "quiz_score": 70,
+        "major": "Biology"
+      },
+      {
+        "id": 23,
+        "quiz_score": 80,
+        "major": "Physics"
+      },
+      {
+        "id": 24,
+        "quiz_score": 90,
+        "major": "Engineering"
+      },
+      {
+        "id": 25,
+        "quiz_score": 60,
+        "major": "Mathematics"
+      },
+      {
+        "id": 26,
+        "quiz_score": 90,
+        "major": "Physics"
+      },
+      {
+        "id": 27,
+        "quiz_score": 80,
+        "major": "Computer Science"
+      },
+      {
+        "id": 28,
+        "quiz_score": 70,
+        "major": "Engineering"
+      },
+      {
+        "id": 29,
+        "quiz_score": 90,
+        "major": "Computer Science"
+      },
+      {
+        "id": 30,
+        "quiz_score": 70,
+        "major": "Biology"
+      }
+    ]
+  }
